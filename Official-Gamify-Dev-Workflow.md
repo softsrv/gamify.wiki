@@ -3,7 +3,7 @@
 
 
 1. clone the `gamify` repo
-2. assign yourself to an issue. move the tile to the "In progress" section in the projects tab
+2. assign yourself to an issue. move the tile to the "In progress" section in the projects tab. Make sure the issue is part of the current milestone
 3. create a new branch. it should be called `feature/<number>` where the number is the number of the issue being worked on.
 4. do your dev. 
 5. When the feature is ready, open a PR from your feature branch to the `develop` branch. This should trigger CI if it has been set up. You should see the status on the PR itself.
