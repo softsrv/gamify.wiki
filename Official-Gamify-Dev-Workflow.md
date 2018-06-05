@@ -7,7 +7,7 @@
 3. create a new branch. it should be called `feature/<number>` where the number is the number of the issue being worked on.
 4. do your dev. 
 5. When the feature is ready, open a PR from your feature branch to the `develop` branch. This should trigger CI if it has been set up. You should see the status on the PR itself.
-6. if your PR cannot be merged due to conflicts, then issue `git pull --rebase origin develop`.  Then resolve the conflicts and push. 
+6. make sure to rebase your branch on latest develop before opening a pr: `git pull --rebase origin develop`.  Resolve conflicts if necessary, then open PR.
 7. If your pr cannot be merged due to failing CI status, try to figure out why it's failing.
 8. The person merging the PR should also delete the feature branch. This option is offered directly in the UI on github.
 9. repeat from step 2
