@@ -1,4 +1,3 @@
-# Official Gamify Dev Workflow:
 
 ## Feature development
 
